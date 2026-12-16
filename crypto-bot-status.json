@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 15:46 CST",
+  "updated": "2026-12-15 23:46 CST",
   "cash": 989.98,
   "start": 1000.0,
   "invested": 0.0,
@@ -37,8 +37,8 @@
   ],
   "scores": {
     "ethereum": 5,
-    "bitcoin": 4,
     "solana": 4,
+    "bitcoin": 3,
     "dogecoin": 3
   },
   "stage": "Stage 1 \u2014 paper only",
